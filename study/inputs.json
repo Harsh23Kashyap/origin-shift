@@ -1,0 +1,63 @@
+{
+  "schema": "origin-shift-inputs-v1",
+  "temperatures_C": [
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    20
+  ],
+  "error_magnitudes": [
+    1,
+    2,
+    4
+  ],
+  "prediction_rule": [
+    "truth1+a",
+    "truth2-b"
+  ],
+  "units": [
+    {
+      "name": "Celsius",
+      "offset": "0/1",
+      "scale": "1/1"
+    },
+    {
+      "name": "Fahrenheit",
+      "offset": "160/9",
+      "scale": "9/5"
+    },
+    {
+      "name": "Kelvin",
+      "offset": "5463/20",
+      "scale": "1/1"
+    }
+  ],
+  "origin_domain": [
+    "0/1",
+    "5463/20"
+  ],
+  "positive_scale_control": 7,
+  "source_aggregates": {
+    "table4_MSE": {
+      "HRRR": "36.91",
+      "Chronos": "16.70",
+      "Informer+Ret": "10.82"
+    },
+    "abstract_rounded_improvement_percent": [
+      71,
+      34
+    ],
+    "table2": {
+      "Informer+Ret": {
+        "MSE": "17.95",
+        "MAE": "3.11"
+      },
+      "Informer+Dec+Ret": {
+        "MSE": "17.79",
+        "MAE": "3.15"
+      }
+    }
+  }
+}

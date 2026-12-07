@@ -1,0 +1,7 @@
+{
+  "sealed_utc": "2026-12-07T22:10:06.437165+00:00",
+  "before_scoring": true,
+  "input_sha256": "90cbd224ab2c3e81a89f3cbbd3c4f74ddb1f932eaf3aff30e5f5b8e4858c98c7",
+  "protocol_sha256": "a999b33a9edd9d46fab00a9adff222b87667d5cf86c73d3bba452dfb03c86aa7",
+  "prescoring_amendment": "Corrected redundant signed-denominator expression before runner/checker/scoring; positive-denominator expression retained. v1 preserved."
+}
