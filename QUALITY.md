@@ -1,0 +1,11 @@
+# Interface evidence and unverified checks
+
+Actual local browser checks cover all three views on desktop and a 390-pixel phone viewport. Tested states include named units; case 31's Fahrenheit-to-Kelvin ranking reversal; custom origin 20 as an exact tie; origin 10 as undefined; invalid text and recovery; the exact origin-8 tie button; invalid case 541 with previous results hidden; valid case 540 recovery; empty search; the 20-case reversal and 180-case undefined filters; pagination; clearing filters; and census-to-case navigation.
+
+A focused ArrowRight key scrolled the phone map region by one observed pixel. This is a targeted keyboard check, not a full focus journey. Both a simulated HTTP 503 and malformed JSON recover through Retry. No console error was observed after recovery.
+
+Four actual downloads match the saved calculations: case 31 in Kelvin, case 31 at undefined origin 10, all five exact interval rows and the 20 filtered reversal cases. Browser calculations independently match 6,096 origin/scale settings. Saved desktop and phone screenshots were inspected. Every phone view has a body width of 390 pixels. Tables and the map scroll inside named, focusable regions. Phone SVG text was enlarged after initial review and its revised rendering checked. The score container was changed to a named group.
+
+Initial whole-page axe results are retained, including unrelated Merlin extension shadow-content violations and the injected QA output region. Final app-scoped scans explicitly exclude that extension and the injected QA controls/output. All three final scans have zero violations. The comparison view retains six incomplete SVG contrast checks; census and method have no incompletes. Declared text-palette foreground/background combinations are at least 4.90:1, including chart text. These checks do not certify every graphical contrast judgment or accessibility requirement.
+
+Actual 200% browser zoom, OS reduced-motion activation, spoken screen-reader review, full keyboard traversal and independent usability review remain unverified. Reduced-motion CSS exists; its existence is not an OS test. No performance score is claimed without a successful provider report. Exact hosted release verification and fresh hosted interaction/export are separate publication gates.
