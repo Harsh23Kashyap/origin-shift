@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "code/run.py", line 60, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "code/run.py", line 56, in main
+    source=inp['source_aggregates'];m=source['table4_MSE'];improvements=[100*(1-F(m['Informer+Ret'])/F(m[x])) for x in ['HRRR','Chronos']];assert [round(v) for v in improvements]==source['abstract_rounded_improvement_percent']
+                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

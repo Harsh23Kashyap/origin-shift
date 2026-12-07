@@ -1,0 +1,8 @@
+{
+  "status": "posthoc",
+  "table2_Chronos_base_MSE": "26.99",
+  "table2_full_MSE": "17.79",
+  "relative_reduction_percent": "92000/2699",
+  "rounded": 34,
+  "interpretation": "Could explain abstract34% at48h; primaryTable4Chronosbaseline mismatch retained; no raw forecast claims"
+}

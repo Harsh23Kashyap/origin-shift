@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "coverage": {
+    "unit_rows": 1620,
+    "affine_regions": 900,
+    "interior_sign_probes": 2952,
+    "controls": {
+      "normalized_absolute_metrics": 3240,
+      "physical_event_decisions": 3240,
+      "positive_scaling": 1620,
+      "forecast_swap": 1620,
+      "duplicate_profiles": 135
+    }
+  },
+  "corruptions": {
+    "unit-loss": {
+      "rejected": true
+    },
+    "missing-case": {
+      "rejected": true
+    },
+    "root-boundary": {
+      "rejected": true
+    },
+    "summary": {
+      "rejected": true
+    }
+  },
+  "raw_sha256": "51c75dc29516d04c77f9f7c719e2827c70aee25552b34ac96c5dae018acc539d",
+  "seconds": 0.3555532079990371
+}
